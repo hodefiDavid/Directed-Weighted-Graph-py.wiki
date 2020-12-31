@@ -41,6 +41,8 @@ This inner class represent node in directed weighted graph: DiGraph.
 - id - Unique integer key
 - tag - Value for temporal marking an node - for marking by algorithms.
 - remark - Temporal data which can be used be algorithms.
-- node_out - dictionary of all the nodes connected to this node. key: id, value: weight of the edge between this node to key node.
-- node_in - dictionary of all the nodes connected from this node. key: id, value: weight of the edge between this node to key node.
+- node_out - dictionary of all the nodes connected to this node. \
+key: id, value: weight of the edge between this node to key node.
+- node_in - dictionary of all the nodes connected from this node. \
+key: id, value: weight of the edge between this node to key node.
 - position - Tuple of (x, y) 2D position.
