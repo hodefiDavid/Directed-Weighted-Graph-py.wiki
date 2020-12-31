@@ -38,3 +38,10 @@ This comparison contains:
 | test3 	| 0.015 	| 0.345371 	| 0        	|
 
 ![תמונה3](https://user-images.githubusercontent.com/73194236/103424560-b56e4a80-4bb5-11eb-9c1e-54e915c092e2.png)
+
+### Plot
+Our plot graph (using matplotlib module): \
+![image](https://user-images.githubusercontent.com/73194236/103424710-92906600-4bb6-11eb-817c-cb955f96e7d8.png)
+
+NetworkX plot: \
+![image](https://user-images.githubusercontent.com/73194236/103424851-5c9fb180-4bb7-11eb-9d4f-0ae632cd35b9.png)
