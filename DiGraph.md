@@ -2,7 +2,7 @@
 This class represent a directed weighted graph, extend the abstract class GraphInterface.
 DiGraph contains inner class NodeData that represent the vertices of the graph.
 Every DiGraph has a dictionary calls nodes contains all the vertices in the graph.
-The keys in this dictionary are the keys of the NodeData ids, that has a unique key to each node.
+The keys in this dictionary are the keys of the NodeData id's, that has a unique key to each node.
 
 ## Methods
 1. `def v_size(self) -> int:` \
@@ -27,7 +27,7 @@ Returns the current version of this graph, on every change in the graph state - 
 Adds an edge to the graph. This connection is adds nodes[id1] into node_in dictionary in nodes[id2], and nodes[id2] into node_out dictionary in nodes[id1]. The value in these dictionaries is the wight of the edge.
 
 8. `def add_node(self, node_id: int, pos: tuple = None) -> bool:` \
-Adds a node to the graph. The node id enter as key in nodes dictionary, and new NodeData as value. This method returns True if the node was added successfully, False o.w.
+Adds a node to the graph. The node's id enter as key in nodes dictionary, and new NodeData as value. This method returns True if the node was added successfully, False o.w.
 
 9. `def remove_node(self, node_id: int) -> bool:` \
 Removes a node from the graph. Removes this node from nodes dictionary, and also removes all the edges connected into this node and from this node. This method returns True if the node was removed successfully, False o.w.
