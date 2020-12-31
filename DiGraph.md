@@ -11,7 +11,7 @@ Returns the number of vertices in this graph. This size taken from length of the
 2. `def e_size(self) -> int:` \
 Returns the number of edges in this graph. This size taken from edge_size field.
 
-3. `def get_all_v(self) -> dict:`
+3. `def get_all_v(self) -> dict:` \
 Return nodes dictionary that contains all the nodes in the Graph, each node is represented using a pair (key, NodeData).
 
 4. `def all_in_edges_of_node(self, id1: int) -> dict:` \
@@ -26,7 +26,7 @@ Returns the current version of this graph, on every change in the graph state - 
 7. `def add_edge(self, id1: int, id2: int, weight: float) -> bool:` \
 Adds an edge to the graph. This connection is adds nodes[id1] into node_in dictionary in nodes[id2], and nodes[id2] into node_out dictionary in nodes[id1]. The value in these dictionaries is the wight of the edge.
 
-8. `def add_node(self, node_id: int, pos: tuple = None) -> bool:`
+8. `def add_node(self, node_id: int, pos: tuple = None) -> bool:` \
 Adds a node to the graph. The node id enter as key in nodes dictionary, and new NodeData as value. This method returns True if the node was added successfully, False o.w.
 
 9. `def remove_node(self, node_id: int) -> bool:` \
