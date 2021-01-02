@@ -9,35 +9,35 @@ This comparison contains:
 - Save test checks the time taken to save big graph, with 10k nodes to json file.
 - Build test checks the time taken to build big graph, with 10k nodes to json file.
 
-|                             	| Java  	| Python   	| NetworkX 	|
-|-----------------------------	|-------	|----------	|----------	|
-| test_save(10kG.json)        	| 2.767 	| 22.77271 	| 22.61246 	|
-| test_built_times(10kG.json) 	| 3.467 	| 4.648077 	| 4.047446 	|
+|                        	| Java  	| Python   	| NetworkX 	|
+|------------------------	|-------	|----------	|----------	|
+| built_times(10kG.json) 	| 2.793 	| 2.641941 	| 2.57013  	|
+|  test_save(10kG.json)  	| 2.428 	| 12.21396 	| 14.31139 	|
 
-![תמונה1](https://user-images.githubusercontent.com/73194236/103424425-e13d0080-4bb4-11eb-9859-ee0b098e3656.png)
+![image](https://user-images.githubusercontent.com/73194236/103467553-d9b65c80-4d58-11eb-9ba2-5008861c8666.png)
 
 ### Connected components
 - Checks the time taken to compute connected component of node and compute connectes of graph, and compares the results.
 
-|                              	| Java  	| Python   	| NetworkX 	|
-|------------------------------	|-------	|----------	|----------	|
-|  test_connected_components() 	| 0.001 	| 0        	| 0        	|
-|  test_connected_components() 	| 0     	| 0.000997 	| 0        	|
-| test_connected_component(1)  	| 0.001 	| 0        	| 0        	|
-| test_connected_component(1)  	| 0     	| 0        	| 0        	|
+|                               	| Java  	| Python   	| NetworkX 	|
+|-------------------------------	|-------	|----------	|----------	|
+|  connected_component(1,) 100K 	| 0.65  	| 0.977386 	| 0.84175  	|
+|  connected_component(1,) 10K  	| 0.703 	| 0.850853 	| 0.905237 	|
+| connected_components()        	| 0     	| 0.000997 	| 0        	|
 
-![תמונה2](https://user-images.githubusercontent.com/73194236/103424481-3da02000-4bb5-11eb-9ef3-0f92f0f387b4.png)
+![image](https://user-images.githubusercontent.com/73194236/103467573-fbafdf00-4d58-11eb-8a4f-8cca2493eb66.png)
 
 ### Shortest path
 - Checks the time taken to compute shortest path between 2 nodes, and compares the results.
 
 |       	| Java  	| Python   	| NetworkX 	|
 |-------	|-------	|----------	|----------	|
-| test1 	| 0.016 	| 0.395642 	| 0        	|
-| test2 	| 0.016 	| 0.940487 	| 0.002992 	|
-| test3 	| 0.015 	| 0.345371 	| 0        	|
+| test1 	| 1.162 	| 0.008977 	| 0.000998 	|
+| test2 	| 0.813 	| 1.574652 	| 241.8570     	|
+| test3 	| 0.679 	| 0        	| 0        	|
+| test4 	| 5.981 	| 0.203113 	| 7.482625 	|
 
-![תמונה3](https://user-images.githubusercontent.com/73194236/103424560-b56e4a80-4bb5-11eb-9c1e-54e915c092e2.png)
+![image](https://user-images.githubusercontent.com/73194236/103467589-374aa900-4d59-11eb-8dd8-5bff31a7713a.png)
 
 ### Plot
 Our plot graph (using matplotlib module): \
