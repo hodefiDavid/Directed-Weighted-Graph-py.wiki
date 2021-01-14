@@ -108,32 +108,35 @@ this function checks if all the objects in one list contains in the other list
 
 
  #### def connected_component and def connected_components 
-        connected_components Finds all the Strongly Connected Component(SCC) in the graph.
-        connected_component Finds the Strongly Connected Component(SCC) that node id1 is a part of.
-        To find the well-linked component that contains the vertex v, we need to construct a group of
-        vertices accessible from vertex v lets call this group A. Then a new graph G-transpose** is built
-        then we will find all the vertices accessible from vertex v in the graph G-transpose lets call this group B
-        Group B ∩ A is a group of vertices that consist the well-linked component of Graph G containing the
-        Vertex v. The complexity of an algorithm in the worst case is (| V | * | E |)  because each vertex passes
-        On all sides of the graph.
-        ** instead of creating a new graph G-transpose we use DFS to the IN_NODE vertices
+
+connected_components Finds all the Strongly Connected Component(SCC) in the graph.
+connected_component Finds the Strongly Connected Component(SCC) that node id1 is a part of.
+To find the well-linked component that contains the vertex v, we need to construct a group of
+vertices accessible from vertex v lets call this group A. Then a new graph G-transpose** is built
+then we will find all the vertices accessible from vertex v in the graph G-transpose lets call this group B
+Group B ∩ A is a group of vertices that consist the well-linked component of Graph G containing the
+Vertex v. The complexity of an algorithm in the worst case is (| V | * | E |)  because each vertex passes
+On all sides of the graph.
+** instead of creating a new graph G-transpose we use DFS to the IN_NODE vertices
 
 we mark the nodes tags with the function dfs_mark 
-        
-        def dfs_mark(self, src_id, tag):
-        using DFS we mark every node that can be reached from the src node
-        we mark the nodes by changing their tag (node.tag) to the given tag
-        :param self: getting the self of this class
-        :return: The list all SCC
-
-        using DFS we collect every node that marked by the function dfs_cc with the function dfs_collect
-        we use reverse DFS that mean instead of going throw the OUT_NODE vertices we going throw IN_NODE vertices
-        we treat the graph as a transpose graph
-        :param src_id:
-        :param tag:
-        :param self: getting the self of this class
-        :param id1: The node id
-        :return: The list of nodes in the SCC
+```       
+def dfs_mark(self, src_id, tag):
+using DFS we mark every node that can be reached from the src node
+we mark the nodes by changing their tag (node.tag) to the given tag
+:param self: getting the self of this class
+:return: The list all SCC
+```
+```
+using DFS we collect every node that marked by the function dfs_cc with the function dfs_collect
+we use reverse DFS that mean instead of going throw the OUT_NODE vertices we going throw IN_NODE vertices
+we treat the graph as a transpose graph
+:param src_id:
+:param tag:
+:param self: getting the self of this class
+:param id1: The node id
+:return: The list of nodes in the SCC
+```
 
 in the function connected_components after we find each SCC we delete the nodes that are in the SSC that we found (in order to minimize the next DFSs)
 the nodes dosent erase from the graph itself only from the deep copy that we created by calling the function transpose_graph 
