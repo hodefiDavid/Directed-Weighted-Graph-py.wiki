@@ -4,6 +4,12 @@ This comparison contains:
 1. Comparing results- to check correctness.
 2. Comparison of running times - to check efficiency.
 
+### PC info:
+Intel® Core™ i7-9750H Processor \
+16GB RAM \
+64-bit operating system
+os Windows 10
+
 ## Results
 ### Save & build
 - Save test checks the time taken to save big graph, with 10k nodes to json file.
@@ -15,17 +21,33 @@ This comparison contains:
 |  test_save(10kG.json)  	| 2.428 	| 12.21396 	| 14.31139 	|
 
 ![image](https://user-images.githubusercontent.com/73194236/103467553-d9b65c80-4d58-11eb-9ba2-5008861c8666.png)
+### Connected component
+- Checks the time taken to compute connected component of node in 5 diffrentes graphs, and compares the results.
+
+|                  | networkX | python   | java    |
+|------------------|----------|----------|---------|
+| G_10_80_1        | 0        | 0.000498 | 0.00025 |
+| G_100_800_1      | 0.000745 | 0.000745 | 0.001   |
+| G_1000_8000_1    | 0.008478 | 0.021924 | 0.00775 |
+| G_10000_80000_1  | 0.091089 | 0.261756 | 0.0515  |
+| G_20000_160000_1 | 0.198121 | 0.579542 | 0.0995  |
+| G_30000_240000_1 | 0.296883 | 0.938383 | 0.15025 |
+
+![image](https://user-images.githubusercontent.com/73194236/104593872-0469b480-5679-11eb-88a9-bf135621d4b9.png)
 
 ### Connected components
-- Checks the time taken to compute connected component of node and compute connectes of graph, and compares the results.
+- Checks the time taken to compute connectes of 5 diffrents graphs, and compares the results.
 
-|                               	| Java  	| Python   	| NetworkX 	|
-|-------------------------------	|-------	|----------	|----------	|
-|  connected_component(1,) 100K 	| 0.65  	| 0.977386 	| 0.84175  	|
-|  connected_component(1,) 10K  	| 0.703 	| 0.850853 	| 0.905237 	|
-| connected_components()        	| 0     	| 0.000997 	| 0        	|
+|                  | networkX | python   | java    |
+|------------------|----------|----------|---------|
+| G_10_80_1        | 0        | 0.000498 | 0.00025 |
+| G_100_800_1      | 0.000745 | 0.000745 | 0.001   |
+| G_1000_8000_1    | 0.008478 | 0.021924 | 0.00775 |
+| G_10000_80000_1  | 0.091089 | 0.261756 | 0.0515  |
+| G_20000_160000_1 | 0.198121 | 0.579542 | 0.0995  |
+| G_30000_240000_1 | 0.296883 | 0.938383 | 0.15025 |
 
-![image](https://user-images.githubusercontent.com/73194236/103467573-fbafdf00-4d58-11eb-8a4f-8cca2493eb66.png)
+![תמונה3](https://user-images.githubusercontent.com/73194236/104594260-9671bd00-5679-11eb-8812-20eff879f780.png)
 
 ### Shortest path
 - Checks the time taken to compute shortest path between 2 nodes, and compares the results.
