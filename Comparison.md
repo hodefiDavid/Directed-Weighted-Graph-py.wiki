@@ -5,6 +5,7 @@ This comparison contains:
 2. Comparison of running times - to check efficiency.
 
 ### PC info:
+All of the tests were done on a computer using: \
 Intel® Core™ i7-9750H Processor \
 16GB RAM \
 64-bit operating system
@@ -52,14 +53,16 @@ os Windows 10
 ### Shortest path
 - Checks the time taken to compute shortest path between 2 nodes, and compares the results.
 
-|       	| Java  	| Python   	| NetworkX 	|
-|-------	|-------	|----------	|----------	|
-| test1 	| 1.162 	| 0.008977 	| 0.000998 	|
-| test2 	| 0.813 	| 1.574652 	| 241.8570     	|
-| test3 	| 0.679 	| 0        	| 0        	|
-| test4 	| 5.981 	| 0.203113 	| 7.482625 	|
+|                  | nx       | python   | java     |
+|------------------|----------|----------|----------|
+| G_10_80_1        | 0        | 0        | 0.000167 |
+| G_100_800_1      | 0.000505 | 0.000322 | 0.0015   |
+| G_1000_8000_1    | 0.003822 | 0.008414 | 0.0155   |
+| G_10000_80000_1  | 0.02611  | 0.06226  | 0.090667 |
+| G_20000_160000_1 | 0.054034 | 0.142074 | 0.237333 |
+| G_30000_240000_1 | 0.120074 | 0.31006  | 0.522833 |
 
-![image](https://user-images.githubusercontent.com/73194236/103467589-374aa900-4d59-11eb-8dd8-5bff31a7713a.png)
+![תמונה4](https://user-images.githubusercontent.com/73194236/104601132-8a3e2d80-5682-11eb-99eb-d5db89564ec8.png)
 
 ### Plot
 Our plot graph (using matplotlib module): \
